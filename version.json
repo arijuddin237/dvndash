@@ -1,6 +1,6 @@
 {
   "version": "2.0.2",
   "build": 4,
-  "url": "https://github.com/arijuddin237/dvndash/releases/download/2.0.0-3/firmware.bin",
+  "url": "https://github.com/arijuddin237/dvndash/releases/download/2.0.2-4/firmware.bin",
   "changelog": "Mode SPP-C Bridge (Juken 5+), perbaikan countdown/reset & log 201m+, koordinat rute GPS, stabilitas GPS M10, tampilan baru Mode 4, dan kecepatan 1 desimal."
 }
